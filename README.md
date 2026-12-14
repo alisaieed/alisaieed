@@ -1,6 +1,6 @@
 <!-- GitHub Profile README — alisaieed -->
 <!-- Lives in the repo `alisaieed/alisaieed` as README.md -->
-<!-- All portfolio links are listed at the very bottom. Find and replace YOUR-PORTFOLIO.netlify.app with your real portfolio address. -->
+<!-- All portfolio links are listed at the very bottom. -->
 
 <div align="center">
 
@@ -244,12 +244,12 @@ I'm open to **remote roles** and **on-site opportunities** across the **GCC and 
   <img src="https://komarev.com/ghpvc/?username=alisaieed&color=1F4E5F&style=flat-square&label=Profile+views" />
 </div>
 
-<!-- Portfolio links: replace YOUR-PORTFOLIO.netlify.app with your real portfolio address. -->
-[portfolio]: https://YOUR-PORTFOLIO.netlify.app
-[stokvera]: https://YOUR-PORTFOLIO.netlify.app/work/stokvera
-[shellafood]: https://YOUR-PORTFOLIO.netlify.app/work/shellafood-multivendor-ecommerce
-[alsorouh]: https://YOUR-PORTFOLIO.netlify.app/work/al-sorouh
-[resmenu]: https://YOUR-PORTFOLIO.netlify.app/work/restaurant-menu-orders-display-management
-[powerhouse]: https://YOUR-PORTFOLIO.netlify.app/work/powerhouse-iraq
-[warith]: https://YOUR-PORTFOLIO.netlify.app/work/warith-international-cancer-institute
-[siem]: https://YOUR-PORTFOLIO.netlify.app/work/siem-system
+<!-- Portfolio links -->
+[portfolio]: https://alisaieed.netlify.app
+[stokvera]: https://alisaieed.netlify.app/work/stokvera
+[shellafood]: https://alisaieed.netlify.app/work/shellafood-multivendor-ecommerce
+[alsorouh]: https://alisaieed.netlify.app/work/al-sorouh
+[resmenu]: https://alisaieed.netlify.app/work/restaurant-menu-orders-display-management
+[powerhouse]: https://alisaieed.netlify.app/work/powerhouse-iraq
+[warith]: https://alisaieed.netlify.app/work/warith-international-cancer-institute
+[siem]: https://alisaieed.netlify.app/work/siem-system
